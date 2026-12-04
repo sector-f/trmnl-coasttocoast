@@ -1,19 +1,65 @@
 {
     "shows": [
         {
-            "title": "Power of Music / Deception Detection",
-            "date": "2026-12-03",
-            "host": "George Noory",
-            "guests": "Jonathan Goldman, Abby Ellin",
-            "first_half": "First Half: Author Jonathan Goldman will discuss the power of music to shift frequencies and change our vibrational state. He'll talk about how music can be harnessed to positively affect our body, mind, and spirit, enhancing our health and wellness.",
-            "second_half": "Second Half: Author and journalist Abby Ellin will explore why we believe liars, fall for convincing stories, and sometimes doubt ourselves before doubting those we love. Sharing her own experience with a fiancé who fabricated his life, Ellin will reveal how deception and leading a double life works, and how to trust our instincts again."
-        },
-        {
             "title": "Mysteries Unravelled / Open Lines",
             "date": "2026-12-04",
             "host": "George Noory",
             "guests": "Lionel Fanthorpe, Open Lines",
             "first_half": "Author and paranormal researcher Reverend Lionel Fanthorpe will explore some of the intriguing mysteries he's investigated. These cases include Oak Island's mysterious shaft, the abandoned Mary Celeste, the centuries-old Voynich Manuscript, the disappearance of the Flannan Isles lighthouse keepers, and Scotland's legendary Big Grey Man of Ben Macdui. Followed by Open Lines in the latter half—give George a call and discuss whatever's on your mind!"
+        },
+        {
+            "title": "Science of Miracles / Grief \u0026 Spiritual Awakening",
+            "date": "2026-12-05",
+            "host": "Lisa Garr",
+            "guests": "Larry Farwell, Lana Duncan-Hartgraves",
+            "first_half": "Neuroscientist and inventor Dr. Larry Farwell joins Lisa Garr (email) to discuss the science behind miracles and extraordinary human abilities. He'll delve into research into advanced human potential and quantum physics. Followed by psychic medium Lana Duncan-Hartgraves, who'll address the parallels between grief and spiritual awakening and explore how the loss of old identities, beliefs, and relationships can spark profound transformation.",
+            "second_half": "6-10p PT: Art Bell - Somewhere in Time returns to 8/22/97 when Prof. Michio Kaku speculated on how our Type Zero civilization might reach Type One status. "
+        },
+        {
+            "title": "1960s Music Legacy / Angels \u0026 Compassion",
+            "date": "2026-12-06",
+            "host": "George Noory",
+            "guests": "Harvey Kubernik, Michael André Ford",
+            "first_half": "First Half: George Noory welcomes author and music historian Harvey Kubernik to discuss why artists like the Beatles, the Beach Boys, Bob Dylan, and the Rolling Stones continue to captivate new generations. He'll also explore the lasting impact of the Summer of Love, Monterey Pop Festival, radio, and music documentaries on popular culture.",
+            "second_half": "Second Half: Author and teacher Michael André Ford will talk about humanity being ready for more love, kindness, and compassion, and how anyone can connect with angels and other beings. He'll show us how to move beyond fear and discover greater love, healing, and endless possibilities."
+        },
+        {
+            "title": "Pearl Harbor Revisited / John Titor Update",
+            "date": "2026-12-07",
+            "guests": "T. Martin Bennett, Oliver Williams, Larry Haber",
+            "first_half": "First Half: Today is the 85th anniversary of the attack on Pearl Harbor. Author T. Martin Bennett will discuss the extraordinary wartime experiences of Japanese Navy Captain Mitsuo Fuchida, the man who led the first wave of air attacks on Pearl Harbor, and the unlikely events that changed his life.",
+            "second_half": "Second Half: Webmaster Oliver Williams and Titor family attorney Larry Haber delve into the story of alleged time traveler John Titor, who appeared on online forums between 1998 and 2001, claiming to be a U.S. military time traveler from 2036. They'll explore the story's origins and why the phenomenon continues to fascinate."
+        },
+        {
+            "title": "Wellness \u0026 Supplementation / UAP Disclosure",
+            "date": "2026-12-08",
+            "host": "George Noory",
+            "guests": "Benjamin Fuchs, Luis Elizondo",
+            "first_half": "First Half: Pharmacist Ben Fuchs will discuss wellness and how supplementation, along with the modern medical model, can be integrated into everyday life to maintain optimal health.",
+            "second_half": "Second Half: Former Counterintelligence Special Agent Luis Elizondo will speak about the Pentagon’s UAP investigations, the push for government transparency, and why these remain a national security concern. He'll also share his role in advancing disclosure, recent government releases, and what science, Congress, and the public may learn about the origins of UFOs."
+        },
+        {
+            "title": "Dream Special",
+            "date": "2026-12-09",
+            "host": "George Noory",
+            "guests": "Edward Bruce Bynum, Greg Mahr",
+            "first_half": "First Half: Join us for our Dream Special as clinical psychologist Dr. Edward Bruce Bynum explores the hidden connections between dreams, family relationships, ancestry, and consciousness. He'll reveal how dreams are connected to psychology, near-death experiences, and ancient spiritual traditions.",
+            "second_half": "Second Half: We continue with our Dream Special as psychiatrist Dr. Greg Mahr discusses what nightmares reveal about our deepest fears, unresolved trauma, and inner psychological world. He'll explore what causes nightmares and disturbing dream imagery, and how these experiences can promote healing and self-discovery."
+        },
+        {
+            "title": "Bigfoot Hunters' Disappearance / Impact of the Beatles",
+            "date": "2026-12-10",
+            "host": "George Noory",
+            "guests": "Chuck Thompson, Chuck Gunderson",
+            "first_half": "First Half: Author Chuck Thompson explores the tragic deaths of two Portland men whose Christmas 2024 disappearance in the wilderness of Southwestern Washington became international news after rumors claimed they were searching for Bigfoot. He'll discuss the origins of the Sasquatch story, the media firestorm that followed, and what the evidence suggests really happened.",
+            "second_half": "Second Half: Author and Beatles historian Chuck Gunderson joins us to commemorate the anniversary of John Lennon's death and reflect on the legacy of the legendary Beatles. He'll recall the band's impact on music, culture, and generations of fans."
+        },
+        {
+            "title": "Legends \u0026 Hidden Knowledge / Open Lines",
+            "date": "2026-12-11",
+            "host": "Connie Willis",
+            "guests": "Howard West, Open Lines",
+            "first_half": "Author and researcher Howard West joins guest host Connie Willis (info) to discuss how ancient myths, legends, and fables may have preserved hidden knowledge beneath their fantastical stories. He'll explore links between alchemy, lost technologies, ancient wireless communication, and the mysterious collapse of Egypt’s 18th Dynasty, revealing clues that challenge conventional views of history. Followed by Open Lines in the latter half. Give Connie a call and discuss whatever's on your mind!"
         }
     ]
 }
