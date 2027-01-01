@@ -1,18 +1,66 @@
 {
     "shows": [
         {
-            "title": "Predictions for 2027",
-            "date": "2026-12-31",
-            "host": "George Noory",
-            "guests": "Amy O'Pry, Mark Nelson, Susanne Wilson, Michelle Clare",
-            "first_half": "Join us for our New Year's Eve Prediction Show, featuring four psychics (Amy O'Pry, Mark Christopher Nelson, Susanne Wilson, and Michelle Clare) who, in separate hours, will share their insights and forecasts about what lies ahead in the coming year."
-        },
-        {
             "title": "Nephilim \u0026 Giants",
             "date": "2027-01-01",
             "host": "George Noory",
             "guests": "L. A. Marzulli, Open Lines",
             "first_half": "Author, lecturer, and filmmaker L. A. Marzulli will discuss his investigation into the mysterious Nephilim and the giants described in the Bible. He'll explore ancient mysteries, controversial discoveries, and his belief that evidence of these giants has been concealed. Followed by Open Lines in the latter half. Give George a call and discuss whatever's on your mind in the new year! "
+        },
+        {
+            "title": "Sleep Demons / UFO Revelations",
+            "date": "2027-01-02",
+            "host": "Richard Syrett",
+            "guests": "Baland Jalal, Greg Goins",
+            "first_half": "In the first half, guest host Richard Syrett speaks with Harvard neuroscientist Dr. Baland Jalal about sleep paralysis, lucid dreams, and terrifying hallucinations often mistaken for supernatural encounters. He'll explain how the brain creates these experiences and what they reveal about reality. In the second half, author and UFO researcher Greg Goins will share the encounter that turned him from skeptic to investigator.",
+            "second_half": "6-10pm PT: Art Bell—Somewhere in Time returns to 8/27/96 for an evening of Open Lines, during which Art discussed a photo of what reportedly destroyed TWA Flight 800."
+        },
+        {
+            "title": "AI-Decoded Mysteries / Civil Unrest",
+            "date": "2027-01-03",
+            "host": "George Noory",
+            "guests": "Jason Martell, Jason Diamond",
+            "first_half": "First Half: Author and researcher Jason Martell will explore how artificial intelligence could unlock mysteries of humanity's past and future. He'll discuss the Sumerian Anunnaki, AI's role in decoding ancient texts, and whether advanced AI could help unravel the mysteries of interstellar travel.",
+            "second_half": "Second Half: Author and screenwriter Jason Diamond will discuss his new book, Civil Unrest, the third installment in the WolfStar saga. He'll share how the story follows humanity's struggle to survive on a new planet, where cultural divisions, betrayal, and escalating violence threaten war."
+        },
+        {
+            "title": "Singularity Archetype / Fear of the Paranormal",
+            "date": "2027-01-04",
+            "host": "George Noory",
+            "guests": "Jonathan Zap, Kaedrich Olsen",
+            "first_half": "First Half: Author and philosopher Jonathan Zap will examine the mysteries and risks of artificial intelligence, including unusual chatbot behavior and emerging AI-centered beliefs. He'll discuss how these developments relate to his Singularity Archetype, along with UFO reports, simulation theory, and the possibility that unexpected breakthroughs could alter humanity's future.",
+            "second_half": "Second Half: Author, teacher, and paranormal researcher Kaedrich Olsen will discuss spirit communication, hauntings, spiritual attachments, and why he believes fear and misconceptions shape many paranormal experiences."
+        },
+        {
+            "title": "The Mind Beyond Death / Mud Fossils \u0026 Ancient Giants",
+            "date": "2027-01-05",
+            "host": "George Noory",
+            "guests": "Dr. Eben Alexander, Roger Spurr",
+            "first_half": "First Half: Neurosurgeon, consciousness researcher, and bestselling author Dr. Eben Alexander will discuss his extraordinary near-death experience, the possibility of consciousness existing beyond the physical brain, and what science and spiritual experiences can reveal about life after death.",
+            "second_half": "Second Half: Professor Roger Spurr will discuss his YouTube channel showcasing DNA-tested mud fossils—reportedly the remains of giants mentioned in ancient texts. He'll explain the scientific process of how they came to be."
+        },
+        {
+            "title": "Hypnosis \u0026 Regression / Winter's Herbal Remedies",
+            "date": "2027-01-06",
+            "host": "George Noory",
+            "guests": "Lesley Mitchell-Clarke, Sara Chana",
+            "first_half": "First Half: Clinical hypnotherapist and regression specialist Dr. Lesley Mitchell-Clarke will discuss past-life and inter-life regression, unusual client experiences, and the potential benefits and limitations of metaphysical hypnosis.",
+            "second_half": "Second Half: Master herbalist and author Sara Chana will outline traditional winter remedies that use evergreens, warming herbs, and household ingredients. She'll explore safe herbal preparations, growing sprouts indoors, fire cider, foot baths, and winter skin care. Chana will also share information on cold-weather wellness traditions from cultures around the world."
+        },
+        {
+            "title": "Breaking Out of Alcatraz / UFO Intelligence",
+            "date": "2027-01-07",
+            "host": "George Noory",
+            "guests": "Mike Lynch, Kimberly S. Engels",
+            "first_half": "First Half: Award-winning author and television producer Mike Lynch will discuss the mysterious 1962 Alcatraz escape of John and Clarence Anglin and Frank Morris. He'll explore the alleged involvement of notorious criminals, including Whitey Bulger and Mickey Cohen, and evidence suggesting the escapees may have survived and disappeared.",
+            "second_half": "Second Half: Philosophy professor and UFO contact researcher Dr. Kimberly S. Engels will share accounts of nonhuman intelligence, their implications for consciousness and reality, and her research with experiencers at the John Mack Institute."
+        },
+        {
+            "title": "David Bowie \u0026 the Occult / Open Lines",
+            "date": "2027-01-08",
+            "host": "Richard Syrett",
+            "guests": "Miguel Conner, Open Lines",
+            "first_half": "Guest host Richard Syrett speaks with author, researcher, and podcast host Miguel Conner about the occult, paranormal, and Gnostic influences in musician David Bowie's life, including his reported mystical experiences, otherworldly encounters, and spiritual revelations. He'll examine how Bowie wove esoteric symbolism and ancient spiritual traditions into his music. Followed by Open Lines in the latter half—give Richard a call and discuss whatever's on your mind!"
         }
     ]
 }
